@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "sendpulse": {
+      "url": "https://mcp.sendpulse.com/mcp"
+    }
+  }
+}

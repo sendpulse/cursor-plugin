@@ -1,0 +1,15 @@
+{
+  "name": "sendpulse",
+  "displayName": "SendPulse",
+  "version": "0.0.1",
+  "description": "Empower AI agents with SendPulse email, CRM, chatbot, SMTP, and course automation",
+  "author": {
+    "name": "SendPulse",
+    "email": "support@sendpulse.com",
+    "url": "https://sendpulse.com"
+  },
+  "homepage": "https://github.com/sendpulse/cursor-plugin",
+  "repository": "https://github.com/sendpulse/cursor-plugin",
+  "keywords": ["sendpulse", "marketing", "mcp"],
+  "logo": "assets/logo.svg"
+}
