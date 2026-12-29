@@ -10,6 +10,7 @@
   },
   "homepage": "https://github.com/sendpulse/cursor-plugin",
   "repository": "https://github.com/sendpulse/cursor-plugin",
+  "license": "MIT",
   "keywords": ["sendpulse", "marketing", "mcp"],
   "logo": "assets/logo.svg"
 }
